@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and credit the original source."
+title: "UK Tariff Quotas 2026 - 779 quotas with volumes"
+type: dataset
+authors:
+  - family-names: "Bousquet"
+    given-names: "Henri"
+abstract: "Search 779 UK tariff quotas for 2026 from the HMRC Trade Tariff: order number, volume, balance, status, validity, origin areas and commodity codes. Embedded data, pay per record."
+url: "https://apify.com/phonic_lily/uk-trade-tariff-quotas"
+repository-code: "https://github.com/adminglobalcostdata/uk-trade-tariff-quotas"
+date-released: 2026-11-27
+keywords:
+  - open-data
+  - dataset
+  - json
+  - jsonl
+  - apify
+  - apify-actor
+  - data-api
+  - trade

@@ -1,0 +1,74 @@
+{
+ "columns": [
+  {
+   "name": "order_number",
+   "type": "string",
+   "description": "Quota order number."
+  },
+  {
+   "name": "quota_definition_sid",
+   "type": "integer",
+   "description": "Quota definition id."
+  },
+  {
+   "name": "initial_volume",
+   "type": "number",
+   "description": "Initial volume."
+  },
+  {
+   "name": "balance",
+   "type": "number",
+   "description": "Remaining balance."
+  },
+  {
+   "name": "measurement_unit",
+   "type": "string",
+   "description": "Unit."
+  },
+  {
+   "name": "monetary_unit",
+   "type": "string",
+   "description": "Monetary unit, null if none."
+  },
+  {
+   "name": "status",
+   "type": "string",
+   "description": "Open, Exhausted, Suspended or Critical."
+  },
+  {
+   "name": "validity_start_date",
+   "type": "string",
+   "description": "Start date (YYYY-MM-DD)."
+  },
+  {
+   "name": "validity_end_date",
+   "type": "string",
+   "description": "End date (YYYY-MM-DD)."
+  },
+  {
+   "name": "last_allocation_date",
+   "type": "string",
+   "description": "Last allocation date, null if none."
+  },
+  {
+   "name": "description",
+   "type": "string",
+   "description": "Description, null if none."
+  },
+  {
+   "name": "geographical_areas",
+   "type": "array",
+   "description": "Origin areas."
+  },
+  {
+   "name": "headings",
+   "type": "array",
+   "description": "HS headings covered."
+  },
+  {
+   "name": "commodity_codes",
+   "type": "array",
+   "description": "Commodity codes covered."
+  }
+ ]
+}
